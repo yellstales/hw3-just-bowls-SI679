@@ -1,6 +1,6 @@
 
 const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:6790';
-const PRODUCTS_ENDPOINT = `${API_URL}/products`;
+const PRODUCTS_ENDPOINT = `${API_URL}/api/products`;
 const IMG_BASE_URL = `${API_URL}/images/`;
 
 
